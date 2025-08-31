@@ -58,7 +58,7 @@ function App() {
 
   return (
     <ThemeProvider>
-      <div className="app-container">
+      <div className="app-container fade-in">
         <header className="header" style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
           <h1>AI Quiz App</h1>
           <ThemeToggle />
@@ -70,7 +70,7 @@ function App() {
               setQuizSetup(null);
               setQuizAttemptId(null);
             }}
-            className="btn-primary"
+            className="btn-primary slide-in-left"
           >
             Logout
           </button>

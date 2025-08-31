@@ -4,7 +4,7 @@ const Question = ({ questionData, selectedOption, onSelect }) => {
   const { question, options } = questionData;
 
   return (
-    <div className="question-card">
+    <div className="question-card fade-in">
       <div className="question-text">{question}</div>
       <div>
         {options.map((opt, idx) => (

@@ -15,7 +15,7 @@ const QuizSetup = ({ onStart }) => {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="form-container">
+    <form onSubmit={handleSubmit} className="form-container fade-in">
       <h2>Setup Your Quiz</h2>
 
       <label>
